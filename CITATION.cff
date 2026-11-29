@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "NonLinearAdaptation"
+type: software
+abstract: "MATLAB and Simulink simulations supporting a nonlinear systems-theoretic framework that identifies the network structures able to adapt to disturbances of any size."
+authors:
+  - given-names: "Priyan"
+    family-names: "Bhattacharya"
+  - given-names: "Karthik"
+    family-names: "Raman"
+  - given-names: "Arun K."
+    family-names: "Tangirala"
+repository-code: "https://github.com/RamanLab/NonLinearAdaptation"
+url: "https://ramanlab.github.io/software/nonlinearadaptation/"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Design Principles for Perfect Adaptation in Biological Networks with Nonlinear Dynamics"
+  authors:
+    - given-names: "Priyan"
+      family-names: "Bhattacharya"
+    - given-names: "Karthik"
+      family-names: "Raman"
+    - given-names: "Arun K."
+      family-names: "Tangirala"
+  journal: "Bulletin of Mathematical Biology"
+  year: 2024
+  volume: "86"
+  start: "100"
+  doi: "10.1007/s11538-024-01318-9"
+
